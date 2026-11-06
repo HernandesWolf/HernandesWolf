@@ -1,90 +1,164 @@
-<!-- Banner do perfil -->
+<!--
+  Perfil profissional — Hernandes Zion
+  Repositório especial: o README.md deste repositório é exibido no perfil GitHub.
+-->
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HernandesWolf/HernandesWolf/main/unnamed.jpg" width="100%" alt="Banner do perfil de Hernandes Zion" />
+  <img src="https://raw.githubusercontent.com/HernandesWolf/HernandesWolf/main/unnamed.jpg" width="100%" alt="Banner de apresentação de Hernandes Zion" />
 </p>
 
-<h1 align="center">Jussier Ernandes (Hernandes Zion)</h1>
+<h1 align="center">Hernandes Zion</h1>
 
 <p align="center">
-  <strong>Desenvolvedor Backend Java | Spring Boot | APIs REST</strong>
+  <strong>Desenvolvedor Backend | Java · Spring Boot · APIs REST</strong>
 </p>
 
 <p align="center">
-  Formado em Análise e Desenvolvimento de Sistemas · Brasil
+  Construindo soluções digitais para problemas reais — com engenharia, visão de produto e atenção às pessoas que usam a tecnologia.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/">LinkedIn</a> ·
   <a href="https://www.youtube.com/@HernandesFullStack">YouTube</a> ·
-  <a href="mailto:jussier30_04@hotmail.com">E-mail</a>
+  <a href="mailto:jussier30_04@hotmail.com">E-mail</a> ·
+  <a href="https://github.com/HernandesWolf?tab=repositories">Repositórios</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white" alt="Java 21" />
+  <img src="https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Flutter-prototipagem-02569B?logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
 ---
 
-## Sobre mim
+## Olá! Que bom ter você por aqui.
 
-Sou formado em Análise e Desenvolvimento de Sistemas e direciono meus estudos e projetos para **desenvolvimento backend com Java, Spring Boot, APIs REST e bancos de dados relacionais**.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e direciono meu trabalho para o desenvolvimento de software, com foco principal em **backend Java e Spring Boot**.
 
-Tenho interesse especial em transformar necessidades de negócio em soluções confiáveis: regras de negócio explícitas, integridade dos dados, segurança, testes e código que possa ser mantido por outras pessoas.
+Minha trajetória também passa por operações, processos e ambientes de negócio. Isso influencia a maneira como penso software: antes de escolher uma tecnologia, procuro entender o problema, quem é afetado por ele e quais regras precisam funcionar de verdade.
 
-Este GitHub reúne projetos práticos, documentação técnica e decisões de implementação. Procuro deixar claro o que cada projeto faz, como executá-lo e quais limitações ainda existem.
+Gosto de construir mais do que telas ou endpoints isolados. Quero compreender o ciclo completo de uma solução: domínio, regras de negócio, dados, segurança, integração, experiência de uso, testes e manutenção.
+
+Atualmente, meu foco técnico está em desenvolver aplicações backend consistentes, documentadas e preparadas para evoluir. Também venho ampliando minha atuação em produtos digitais e interfaces com Flutter.
+
+## Como penso desenvolvimento
+
+- **Problema antes da ferramenta:** tecnologia precisa resolver uma necessidade concreta.
+- **Regra de negócio explícita:** sistemas devem proteger o fluxo correto, não apenas armazenar informações.
+- **Dados confiáveis:** consistência, transações, concorrência e rastreabilidade importam.
+- **Segurança desde a base:** autenticação, autorização e privacidade não são acabamento.
+- **Código verificável:** testes, documentação e decisões técnicas precisam tornar o projeto compreensível.
+- **Tecnologia centrada em pessoas:** uma solução útil considera o contexto de quem vai utilizá-la.
 
 ## Projetos em destaque
 
-### [VagaRadar — Gestão de oportunidades e análise de aderência](https://github.com/HernandesWolf/VagaRadar_H1)
+São projetos autorais de portfólio e desenvolvimento. Cada repositório documenta seu escopo, decisões técnicas, instruções de execução e limitações conhecidas.
 
-API REST para organizar candidaturas e comparar os requisitos das vagas com as competências cadastradas pelo usuário.
+### 01 · NORTE — orientação pessoal com tecnologia
 
-**Destaques técnicos:** análise determinística de lacunas (score de 0 a 100), pesos diferentes para requisitos obrigatórios e desejáveis, extração assistida de requisitos a partir do texto da vaga, máquina de estados para candidaturas, alertas e estatísticas.
+[![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
 
-**Tecnologias:** Java 17 · Spring Boot · PostgreSQL · H2 · Flyway · OpenAPI/Swagger · Docker · JUnit.
+Uma plataforma em desenvolvimento para ajudar pessoas a compreender seu momento, organizar prioridades e transformar possibilidades em próximos passos realistas.
 
-> A versão atual é voltada a uso individual e demonstração. Consulte o README para conhecer as limitações de segurança e o escopo implementado.
+**O desafio:** criar uma experiência que não trate pessoas como máquinas de produtividade. O produto considera contexto, limites, energia, responsabilidades e objetivos individuais.
 
-### [StockFlow — Gestão de estoque e vendas](https://github.com/HernandesWolf/StockFlow-H1)
+**Trabalho técnico:** API REST com Java 21 e Spring Boot, autenticação JWT, persistência PostgreSQL, migrações Flyway e protótipo de aplicativo com Flutter.
 
-API REST para gestão comercial, com foco na integridade das operações de estoque e vendas.
+**Estado:** fundação do backend implementada e cliente Flutter em prototipagem. A integração entre aplicativo e API e os recursos de IA fazem parte das próximas etapas — ainda não são funcionalidades concluídas.
 
-**Destaques técnicos:** controle de concorrência com bloqueio de linhas, idempotência para evitar vendas duplicadas, transações, trilha de auditoria, autenticação JWT e regras para impedir estoque negativo.
-
-**Tecnologias:** Java 21 · Spring Boot · PostgreSQL · Spring Security · JPA · Flyway · Docker · Testcontainers.
-
-### [FlowDesk — Gestão de chamados e ordens de serviço](https://github.com/HernandesWolf/Flowdesk_26)
-
-Plataforma backend de service desk para empresas de manutenção, suporte e serviços em campo.
-
-**Destaques técnicos:** arquitetura multi-tenant, fluxo de estados validado, controle de acesso por perfil, histórico de auditoria, alertas de SLA, notificações assíncronas e relatórios.
-
-**Tecnologias:** Java 21 · Spring Boot · PostgreSQL · Spring Security · JWT · Flyway · Testcontainers · Docker.
-
-### [Restaurante — Landing page](https://github.com/HernandesWolf/Restaurante-landing-page)
-
-Projeto de interface web para apresentação de um negócio de restaurante.
+[Conheça o NORTE →](https://github.com/HernandesWolf/NORTE)
 
 ---
 
-## Tecnologias e ferramentas
+### 02 · FlowDesk — gestão de serviços e ordens de trabalho
 
-**Foco principal**
-- Java
-- Spring Boot
-- APIs REST
-- SQL e bancos de dados relacionais
-- Git e GitHub
+[![FlowDesk](https://img.shields.io/badge/Projeto-FlowDesk-2563EB?style=flat-square)](https://github.com/HernandesWolf/Flowdesk_26)
 
-**Ferramentas utilizadas nos projetos**
-- PostgreSQL · MySQL · H2 · SQLite
-- Spring Data JPA · Hibernate · Flyway
-- JUnit · Mockito · Testcontainers
-- Docker · Maven · Postman
-- Python
+Backend multiempresa para operações de manutenção, suporte e serviços em campo.
 
-## Contato
+**Desafios de engenharia:** isolamento entre empresas, controle de acesso por perfil, fluxo de estados explícito, trilha de auditoria, alertas de SLA, notificações assíncronas e relatórios.
 
-- **LinkedIn:** [Jussier Ernandes](https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/)
-- **YouTube:** [@HernandesFullStack](https://www.youtube.com/@HernandesFullStack)
-- **E-mail:** [jussier30_04@hotmail.com](mailto:jussier30_04@hotmail.com)
+**Tecnologias:** Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · Flyway · Testcontainers · Docker.
+
+[Explorar o código e as decisões técnicas →](https://github.com/HernandesWolf/Flowdesk_26)
 
 ---
 
-<p align="center">Projetos práticos, decisões documentadas e evolução contínua em backend.</p>
+### 03 · StockFlow — vendas e controle de estoque
+
+[![StockFlow](https://img.shields.io/badge/Projeto-StockFlow-16A34A?style=flat-square)](https://github.com/HernandesWolf/StockFlow-H1)
+
+API para operações comerciais com atenção especial à integridade dos dados.
+
+**Desafios de engenharia:** concorrência no estoque, transações, prevenção de vendas duplicadas por idempotência, histórico de movimentações e controle de acesso.
+
+**Tecnologias:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · PostgreSQL · Flyway · JUnit · Mockito · Testcontainers · Docker.
+
+[Explorar o projeto →](https://github.com/HernandesWolf/StockFlow-H1)
+
+---
+
+### 04 · VagaRadar — organização e análise de oportunidades
+
+[![VagaRadar](https://img.shields.io/badge/Projeto-VagaRadar-7C3AED?style=flat-square)](https://github.com/HernandesWolf/VagaRadar_H1)
+
+Aplicação para organizar oportunidades profissionais e comparar requisitos de vagas com competências cadastradas.
+
+**Diferencial:** motor determinístico de análise de lacunas, com pontuação explicável, distinção entre requisitos obrigatórios e desejáveis e prioridades de estudo.
+
+**Tecnologias:** Java · Spring Boot · PostgreSQL · H2 · Flyway · OpenAPI/Swagger · Docker · JUnit.
+
+[Explorar o projeto →](https://github.com/HernandesWolf/VagaRadar_H1)
+
+---
+
+## Minha base técnica
+
+| Área | Tecnologias e práticas |
+|---|---|
+| **Linguagem principal** | Java 21 |
+| **Backend** | Spring Boot, Spring Web, Spring Data JPA, Spring Security |
+| **APIs** | REST, DTOs, validação, documentação OpenAPI |
+| **Persistência** | PostgreSQL, MySQL, H2, SQL, Hibernate |
+| **Dados e evolução** | JPA, Flyway, transações, concorrência e idempotência |
+| **Segurança** | Spring Security, JWT, autorização por perfil |
+| **Qualidade** | JUnit 5, Mockito, MockMvc, Testcontainers |
+| **Infraestrutura** | Docker, Docker Compose, Maven, Git, GitHub Actions |
+| **Interface e prototipagem** | Flutter, HTML, CSS e JavaScript |
+| **Exploração complementar** | Python |
+
+Meu eixo de aprofundamento é **backend**. As demais tecnologias entram conforme a necessidade dos produtos e projetos.
+
+## O que estou desenvolvendo agora
+
+- Evolução de APIs Java com regras de negócio mais robustas.
+- Arquitetura modular e organização por domínio.
+- Segurança, autorização e proteção de dados.
+- Testes automatizados e integração com PostgreSQL.
+- Integração entre backend e aplicações cliente.
+- Construção de produtos digitais com utilidade prática e experiência humana.
+
+## Formação
+
+**Análise e Desenvolvimento de Sistemas** — formação concluída.
+
+## Vamos conversar?
+
+Tenho interesse em oportunidades de desenvolvimento backend, especialmente com Java e Spring Boot, além de projetos em que engenharia de software e necessidades reais de negócio caminhem juntas.
+
+Estou aberto a oportunidades remotas e presenciais, colaboração técnica e projetos profissionais.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/"><strong>Conecte-se comigo no LinkedIn</strong></a>
+  ·
+  <a href="mailto:jussier30_04@hotmail.com"><strong>Entre em contato por e-mail</strong></a>
+</p>
+
+---
+
+<p align="center">
+  <em>Aprender, construir, testar, melhorar. Software é evolução contínua — e eu também.</em>
+</p>
