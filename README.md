@@ -4,7 +4,7 @@
 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HernandesWolf/HernandesWolf/main/unnamed.jpg" width="100%" alt="Banner de apresentação de Hernandes Zion" />
+      <img src="banner-github-backend-v6.png" width="100%" alt="Banner de apresentação de Hernandes Zion" />
 </p>
 
 <h1 align="center">Hernandes Zion</h1>
