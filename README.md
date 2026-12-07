@@ -14,13 +14,17 @@
 </p>
 
 <p align="center">
+  Backend de verdade, construído passo a passo — APIs, bancos de dados, cloud e IA, do zero ao deploy, com o código aberto.
+</p>
+
+<p align="center">
   Construindo soluções digitais para problemas reais — com engenharia, visão de produto e atenção às pessoas que usam a tecnologia.
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/">LinkedIn</a> ·
   <a href="https://www.youtube.com/@HernandesFullStack">YouTube</a> ·
-  <a href="mailto:jussier30_04@hotmail.com">E-mail</a> ·
+  <a href="mailto:jussieromenssageiro@gmail.com">E-mail</a> ·
   <a href="https://github.com/HernandesWolf?tab=repositories">Repositórios</a>
 </p>
 
@@ -29,6 +33,8 @@
   <img src="https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React 19" />
   <img src="https://img.shields.io/badge/Flutter-prototipagem-02569B?logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
@@ -57,7 +63,23 @@ Atualmente, meu foco técnico está em desenvolver aplicações backend consiste
 
 São projetos autorais de portfólio e desenvolvimento. Cada repositório documenta seu escopo, decisões técnicas, instruções de execução e limitações conhecidas.
 
-### 01 · NORTE — orientação pessoal com tecnologia
+### 01 · PRF TÁTICO — preparação inteligente para a PRF 2027
+
+[![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_TÁTICO-173F35?style=flat-square)](https://github.com/HernandesWolf/prf-tatico)
+
+Plataforma inteligente de preparação para concursos públicos, começando pela PRF 2027, com foco em desempenho no estilo CEBRASPE, aprendizagem adaptativa e evolução mensurável.
+
+**O desafio:** transformar preparação em um processo estruturado — entender o edital, diagnosticar o candidato, organizar o estudo, treinar com questões e simulados, e medir a evolução.
+
+**Trabalho técnico:** React 19, TypeScript, TanStack Start/Router, Tailwind CSS, Supabase/PostgreSQL, Drizzle, Bun, Vitest.
+
+**Estado:** em desenvolvimento ativo. O foco atual é uma experiência completa da PRF 2021 — edital verticalizado, banco de questões com gabarito versionado, resolução com histórico e simulado sob as regras da CEBRASPE.
+
+[Conheça o PRF TÁTICO →](https://github.com/HernandesWolf/prf-tatico)
+
+---
+
+### 02 · NORTE — orientação pessoal com tecnologia
 
 [![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
 
@@ -73,7 +95,7 @@ Uma plataforma em desenvolvimento para ajudar pessoas a compreender seu momento,
 
 ---
 
-### 02 · FlowDesk — gestão de serviços e ordens de trabalho
+### 03 · FlowDesk — gestão de serviços e ordens de trabalho
 
 [![FlowDesk](https://img.shields.io/badge/Projeto-FlowDesk-2563EB?style=flat-square)](https://github.com/HernandesWolf/Flowdesk_26)
 
@@ -87,7 +109,7 @@ Backend multiempresa para operações de manutenção, suporte e serviços em ca
 
 ---
 
-### 03 · StockFlow — vendas e controle de estoque
+### 04 · StockFlow — vendas e controle de estoque
 
 [![StockFlow](https://img.shields.io/badge/Projeto-StockFlow-16A34A?style=flat-square)](https://github.com/HernandesWolf/StockFlow-H1)
 
@@ -101,7 +123,7 @@ API para operações comerciais com atenção especial à integridade dos dados.
 
 ---
 
-### 04 · VagaRadar — organização e análise de oportunidades
+### 05 · VagaRadar — organização e análise de oportunidades
 
 [![VagaRadar](https://img.shields.io/badge/Projeto-VagaRadar-7C3AED?style=flat-square)](https://github.com/HernandesWolf/VagaRadar_H1)
 
@@ -112,6 +134,20 @@ Aplicação para organizar oportunidades profissionais e comparar requisitos de 
 **Tecnologias:** Java · Spring Boot · PostgreSQL · H2 · Flyway · OpenAPI/Swagger · Docker · JUnit.
 
 [Explorar o projeto →](https://github.com/HernandesWolf/VagaRadar_H1)
+
+---
+
+### 06 · Restaurante — landing page + API para restaurantes
+
+[![Restaurante](https://img.shields.io/badge/Projeto-Restaurante-EA580C?style=flat-square)](https://github.com/HernandesWolf/Restaurante-landing-page)
+
+Landing page com cardápio online, pedidos e reserva de mesa, integrada a uma API REST — pensada para ser reaproveitada por restaurantes, pizzarias e lanchonetes.
+
+**Desafios de engenharia:** cálculo automático de total e baixa de estoque transacional, reservas com validação, autenticação JWT e relatório de faturamento do dia.
+
+**Tecnologias:** Java 17 · Spring Boot · Spring Security · JWT · PostgreSQL · HTML · CSS · JavaScript · Docker.
+
+[Explorar o projeto →](https://github.com/HernandesWolf/Restaurante-landing-page)
 
 ---
 
@@ -127,7 +163,7 @@ Aplicação para organizar oportunidades profissionais e comparar requisitos de 
 | **Segurança** | Spring Security, JWT, autorização por perfil |
 | **Qualidade** | JUnit 5, Mockito, MockMvc, Testcontainers |
 | **Infraestrutura** | Docker, Docker Compose, Maven, Git, GitHub Actions |
-| **Interface e prototipagem** | Flutter, HTML, CSS e JavaScript |
+| **Interface e prototipagem** | React, TypeScript, Flutter, HTML, CSS e JavaScript |
 | **Exploração complementar** | Python |
 
 Meu eixo de aprofundamento é **backend**. As demais tecnologias entram conforme a necessidade dos produtos e projetos.
@@ -154,7 +190,7 @@ Estou aberto a oportunidades remotas e presenciais, colaboração técnica e pro
 <p align="center">
   <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/"><strong>Conecte-se comigo no LinkedIn</strong></a>
   ·
-  <a href="mailto:jussier30_04@hotmail.com"><strong>Entre em contato por e-mail</strong></a>
+  <a href="mailto:jussieromenssageiro@gmail.com"><strong>Entre em contato por e-mail</strong></a>
 </p>
 
 ---
