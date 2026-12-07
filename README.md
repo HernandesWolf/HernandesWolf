@@ -14,6 +14,10 @@
 </p>
 
 <p align="center">
+  Disponível para oportunidades remotas · Backend Java & Spring Boot · Brasil
+</p>
+
+<p align="center">
   Backend de verdade, construído passo a passo — APIs, bancos de dados, cloud e IA, do zero ao deploy, com o código aberto.
 </p>
 
@@ -42,22 +46,15 @@
 
 ## Olá! Que bom ter você por aqui.
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e direciono meu trabalho para o desenvolvimento de software, com foco principal em **backend Java e Spring Boot**.
+Sou formado em **Análise e Desenvolvimento de Sistemas**, com foco em **backend Java e Spring Boot**. Minha trajetória em operações e ambientes de negócio moldou como construo software: primeiro o problema, quem é afetado por ele e quais regras precisam funcionar de verdade.
 
-Minha trajetória também passa por operações, processos e ambientes de negócio. Isso influencia a maneira como penso software: antes de escolher uma tecnologia, procuro entender o problema, quem é afetado por ele e quais regras precisam funcionar de verdade.
-
-Gosto de construir mais do que telas ou endpoints isolados. Quero compreender o ciclo completo de uma solução: domínio, regras de negócio, dados, segurança, integração, experiência de uso, testes e manutenção.
-
-Atualmente, meu foco técnico está em desenvolver aplicações backend consistentes, documentadas e preparadas para evoluir. Também venho ampliando minha atuação em produtos digitais e interfaces com Flutter.
+Construo o ciclo completo de uma solução — domínio, regras de negócio, dados, segurança, integração, testes e deploy — em aplicações backend consistentes, documentadas e preparadas para evoluir, também com produtos digitais e interfaces em Flutter.
 
 ## Como penso desenvolvimento
 
-- **Problema antes da ferramenta:** tecnologia precisa resolver uma necessidade concreta.
-- **Regra de negócio explícita:** sistemas devem proteger o fluxo correto, não apenas armazenar informações.
+- **Problema antes da ferramenta:** tecnologia precisa resolver uma necessidade concreta, com regras de negócio explícitas.
 - **Dados confiáveis:** consistência, transações, concorrência e rastreabilidade importam.
-- **Segurança desde a base:** autenticação, autorização e privacidade não são acabamento.
-- **Código verificável:** testes, documentação e decisões técnicas precisam tornar o projeto compreensível.
-- **Tecnologia centrada em pessoas:** uma solução útil considera o contexto de quem vai utilizá-la.
+- **Segurança e código verificável:** autenticação, autorização e privacidade desde a base, com testes, documentação e decisões técnicas que tornam o projeto compreensível.
 
 ## Projetos em destaque
 
@@ -183,9 +180,7 @@ Meu eixo de aprofundamento é **backend**. As demais tecnologias entram conforme
 
 ## Vamos conversar?
 
-Tenho interesse em oportunidades de desenvolvimento backend, especialmente com Java e Spring Boot, além de projetos em que engenharia de software e necessidades reais de negócio caminhem juntas.
-
-Estou aberto a oportunidades remotas e presenciais, colaboração técnica e projetos profissionais.
+Se você precisa de um backend que entrega APIs consistentes, documentadas e testadas, com código aberto para avaliar — fale comigo no LinkedIn ou por e-mail.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/"><strong>Conecte-se comigo no LinkedIn</strong></a>
