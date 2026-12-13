@@ -62,7 +62,7 @@ São projetos autorais de portfólio e desenvolvimento. Cada repositório docume
 
 ### 01 · PRF TÁTICO — preparação inteligente para a PRF 2027
 
-<p align="center"><a href="https://prf-tatico.vercel.app"><img src="https://raw.githubusercontent.com/HernandesWolf/prf-tatico/main/assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="100%" /></a></p>
+<p align="center"><a href="https://prf-tatico.vercel.app"><img src="https://raw.githubusercontent.com/HernandesWolf/prf-tatico/main/assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
 
 [![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_TÁTICO-173F35?style=flat-square)](https://github.com/HernandesWolf/prf-tatico)
 
@@ -79,6 +79,8 @@ Plataforma inteligente de preparação para concursos públicos, começando pela
 ---
 
 ### 02 · NORTE — orientação pessoal com tecnologia
+<p align="center"><a href="https://github.com/HernandesWolf/NORTE"><img src="https://raw.githubusercontent.com/HernandesWolf/NORTE/main/assets/images/NORTE_%20Seu%20Guia%20para%20uma%20Vida%20com%20Sentido.png" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" /></a></p>
+
 
 [![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
 
@@ -95,6 +97,8 @@ Uma plataforma em desenvolvimento para ajudar pessoas a compreender seu momento,
 ---
 
 ### 03 · FlowDesk — gestão de serviços e ordens de trabalho
+<p align="center"><a href="https://github.com/HernandesWolf/Flowdesk_26"><img src="https://raw.githubusercontent.com/HernandesWolf/Flowdesk_26/main/docs/flowdesk-banner.svg" alt="FlowDesk — service desk, work orders and SLA" width="640" /></a></p>
+
 
 [![FlowDesk](https://img.shields.io/badge/Projeto-FlowDesk-2563EB?style=flat-square)](https://github.com/HernandesWolf/Flowdesk_26)
 
@@ -109,6 +113,8 @@ Backend multiempresa para operações de manutenção, suporte e serviços em ca
 ---
 
 ### 04 · StockFlow — vendas e controle de estoque
+<p align="center"><a href="https://github.com/HernandesWolf/StockFlow-H1"><img src="https://raw.githubusercontent.com/HernandesWolf/StockFlow-H1/main/docs/stockflow-banner.svg" alt="StockFlow — vendas, estoque e integridade" width="640" /></a></p>
+
 
 [![StockFlow](https://img.shields.io/badge/Projeto-StockFlow-16A34A?style=flat-square)](https://github.com/HernandesWolf/StockFlow-H1)
 
@@ -123,6 +129,8 @@ API para operações comerciais com atenção especial à integridade dos dados.
 ---
 
 ### 05 · VagaRadar — organização e análise de oportunidades
+<p align="center"><a href="https://github.com/HernandesWolf/VagaRadar_H1"><img src="https://raw.githubusercontent.com/HernandesWolf/VagaRadar_H1/main/docs/vagaradar-banner.svg" alt="VagaRadar — Career Intelligence" width="640" /></a></p>
+
 
 [![VagaRadar](https://img.shields.io/badge/Projeto-VagaRadar-7C3AED?style=flat-square)](https://github.com/HernandesWolf/VagaRadar_H1)
 
@@ -137,6 +145,8 @@ Aplicação para organizar oportunidades profissionais e comparar requisitos de 
 ---
 
 ### 06 · Restaurante — landing page + API para restaurantes
+<p align="center"><a href="https://github.com/HernandesWolf/Restaurante-landing-page"><img src="https://raw.githubusercontent.com/HernandesWolf/Restaurante-landing-page/main/docs/banner-restaurante.svg" alt="Restaurante — Landing Page e API REST" width="640" /></a></p>
+
 
 [![Restaurante](https://img.shields.io/badge/Projeto-Restaurante-EA580C?style=flat-square)](https://github.com/HernandesWolf/Restaurante-landing-page)
 
