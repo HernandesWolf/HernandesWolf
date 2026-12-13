@@ -72,7 +72,7 @@ Plataforma inteligente de preparação para concursos públicos, começando pela
 
 **Estado:** em desenvolvimento ativo. O foco atual é uma experiência completa da PRF 2021 — edital verticalizado, banco de questões com gabarito versionado, resolução com histórico e simulado sob as regras da CEBRASPE.
 
-[Conheça o PRF TÁTICO →](https://github.com/HernandesWolf/prf-tatico)
+[Conheça o PRF TÁTICO →](https://github.com/HernandesWolf/prf-tatico) · [▶ Testar a plataforma](https://prf-tatico.vercel.app)
 
 ---
 
