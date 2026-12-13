@@ -62,6 +62,8 @@ São projetos autorais de portfólio e desenvolvimento. Cada repositório docume
 
 ### 01 · PRF TÁTICO — preparação inteligente para a PRF 2027
 
+<p align="center"><a href="https://prf-tatico.vercel.app"><img src="https://raw.githubusercontent.com/HernandesWolf/prf-tatico/main/assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="100%" /></a></p>
+
 [![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_TÁTICO-173F35?style=flat-square)](https://github.com/HernandesWolf/prf-tatico)
 
 Plataforma inteligente de preparação para concursos públicos, começando pela PRF 2027, com foco em desempenho no estilo CEBRASPE, aprendizagem adaptativa e evolução mensurável.
