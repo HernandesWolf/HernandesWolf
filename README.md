@@ -5,7 +5,7 @@
 -->
 
 <p align="center">
-      <img src="banner-github-backend-v6.png" width="100%" alt="Banner de apresentação de Hernandes Zion" />
+      <img src="assets/banner-github-backend-v6.svg" width="100%" alt="Banner de apresentação de Hernandes Zion" />
 </p>
 
 <h1 align="center">Hernandes Zion</h1>
@@ -65,9 +65,9 @@ São projetos autorais de portfólio e desenvolvimento. Cada repositório docume
 
 ### 01 · PRF TÁTICO — preparação inteligente para a PRF 2027
 
-<p align="center"><a href="https://prf-tatico.vercel.app"><img src="https://raw.githubusercontent.com/HernandesWolf/prf-tatico/main/assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
+<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
 
-[![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_T%C3%81TICO-173F35?style=flat-square)](https://github.com/HernandesWolf/prf-tatico)
+[![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_T%C3%81TICO-173F35?style=flat-square)](https://prf-tatico.vercel.app)
 
 Plataforma de preparação para concursos públicos, começando pela PRF 2027, com foco em desempenho no estilo CEBRASPE, aprendizagem adaptativa e evolução mensurável.
 
@@ -75,15 +75,15 @@ Plataforma de preparação para concursos públicos, começando pela PRF 2027, c
 
 **Estado:** em desenvolvimento ativo e acessível publicamente. Já conta com edital verticalizado, banco de questões em crescimento contínuo, resolução com histórico, caderno de erros, revisões, flashcards, simulado completo de 120 itens com seleção de língua estrangeira e mapa de incidência por disciplina. Ainda não é um produto completo: o banco de questões segue em expansão lote a lote.
 
-[Conheça o PRF TÁTICO →](https://github.com/HernandesWolf/prf-tatico) · [▶ Testar a plataforma](https://prf-tatico.vercel.app)
+[▶ Testar a plataforma](https://prf-tatico.vercel.app)
 
 ---
 
 ### 02 · VYBRA EMOTION — inteligência emocional e organização pessoal
 
-<p align="center"><a href="https://github.com/HernandesWolf/VYBRA_H1"><img src="https://raw.githubusercontent.com/HernandesWolf/VYBRA_H1/main/assets/vybra-banner.svg" alt="VYBRA EMOTION — Sua vida. Seu ritmo. Sua evolução." width="640" /></a></p>
+<p align="center"><img src="assets/vybra-banner-principal-v4.svg" alt="VYBRA EMOTION — Sua vida. Seu ritmo. Sua evolução." width="640" /></p>
 
-[![VYBRA EMOTION](https://img.shields.io/badge/Projeto-VYBRA_EMOTION-7C5CFF?style=flat-square)](https://github.com/HernandesWolf/VYBRA_H1)
+![VYBRA EMOTION](https://img.shields.io/badge/Projeto-VYBRA_EMOTION-7C5CFF?style=flat-square)
 
 Plataforma em desenvolvimento que conecta rotina, emoções, finanças e um assistente pessoal em uma única experiência — sem reduzir a vida humana a uma lista de tarefas.
 
@@ -91,13 +91,12 @@ Plataforma em desenvolvimento que conecta rotina, emoções, finanças e um assi
 
 **Estado:** em resgate e desenvolvimento, com núcleo backend + mobile integrado (check-ins emocionais, tarefas, finanças e dashboard). Ainda não está homologado para produção nem aberto a beta com terceiros; assistente com avatar e conexões sociais são direção futura.
 
-[Conheça o VYBRA EMOTION →](https://github.com/HernandesWolf/VYBRA_H1)
 
 ---
 
 ### 03 · NORTE — orientação pessoal com tecnologia
 
-<p align="center"><a href="https://github.com/HernandesWolf/NORTE"><img src="https://raw.githubusercontent.com/HernandesWolf/NORTE/main/assets/images/NORTE_%20Seu%20Guia%20para%20uma%20Vida%20com%20Sentido.png" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" /></a></p>
+<p align="center"><a href="https://github.com/HernandesWolf/NORTE"><img src="assets/norte-capa.svg" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" /></a></p>
 
 [![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
 
