@@ -63,56 +63,7 @@ Construo o ciclo completo de uma solução — domínio, regras de negócio, dad
 
 São projetos autorais de portfólio e desenvolvimento. Cada repositório documenta seu escopo, decisões técnicas, instruções de execução e limitações conhecidas.
 
-### 01 · PRF TÁTICO — preparação inteligente para a PRF 2027
-
-<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
-
-[![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_T%C3%81TICO-173F35?style=flat-square)](https://prf-tatico.vercel.app)
-
-Plataforma de preparação para concursos públicos, começando pela PRF 2027, com foco em desempenho no estilo CEBRASPE, aprendizagem adaptativa e evolução mensurável.
-
-**Trabalho técnico:** React 19, TypeScript, TanStack Start/Router, Tailwind CSS 4, Supabase/PostgreSQL, Drizzle, Bun, Vitest, GitHub Actions.
-
-**Estado:** em desenvolvimento ativo e acessível publicamente. Já conta com edital verticalizado, banco de questões em crescimento contínuo, resolução com histórico, caderno de erros, revisões, flashcards, simulado completo de 120 itens com seleção de língua estrangeira e mapa de incidência por disciplina. Ainda não é um produto completo: o banco de questões segue em expansão lote a lote.
-
-[▶ Testar a plataforma](https://prf-tatico.vercel.app)
-
----
-
-### 02 · VYBRA EMOTION — inteligência emocional e organização pessoal
-
-<p align="center"><img src="assets/vybra-banner-principal-v4.svg" alt="VYBRA EMOTION — Sua vida. Seu ritmo. Sua evolução." width="640" /></p>
-
-![VYBRA EMOTION](https://img.shields.io/badge/Projeto-VYBRA_EMOTION-7C5CFF?style=flat-square)
-
-Plataforma em desenvolvimento que conecta rotina, emoções, finanças e um assistente pessoal em uma única experiência — sem reduzir a vida humana a uma lista de tarefas.
-
-**Trabalho técnico:** Java 21, Spring Boot, PostgreSQL com Flyway, autenticação JWT com refresh token rotativo e revogação, aplicativo Flutter conectado à API, Docker Compose e GitHub Actions.
-
-**Estado:** em resgate e desenvolvimento, com núcleo backend + mobile integrado (check-ins emocionais, tarefas, finanças e dashboard). Ainda não está homologado para produção nem aberto a beta com terceiros; assistente com avatar e conexões sociais são direção futura.
-
-
----
-
-### 03 · NORTE — orientação pessoal com tecnologia
-
-<p align="center"><a href="https://github.com/HernandesWolf/NORTE"><img src="assets/norte-capa.svg" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" /></a></p>
-
-[![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
-
-Uma plataforma em desenvolvimento para ajudar pessoas a compreender seu momento, organizar prioridades e transformar possibilidades em próximos passos realistas.
-
-**O desafio:** criar uma experiência que não trate pessoas como máquinas de produtividade. O produto considera contexto, limites, energia, responsabilidades e objetivos individuais.
-
-**Trabalho técnico:** API REST com Java 21 e Spring Boot, autenticação JWT, persistência PostgreSQL, migrações Flyway e aplicativo Flutter.
-
-**Estado:** fundação do backend implementada e cliente Flutter em evolução. Recursos de IA fazem parte das próximas etapas — ainda não são funcionalidades concluídas.
-
-[Conheça o NORTE →](https://github.com/HernandesWolf/NORTE)
-
----
-
-### 04 · FlowDesk — gestão de serviços e ordens de trabalho
+### 01 · FlowDesk — gestão de serviços e ordens de trabalho
 
 <p align="center"><a href="https://github.com/HernandesWolf/Flowdesk_26"><img src="https://raw.githubusercontent.com/HernandesWolf/Flowdesk_26/main/docs/flowdesk-banner.svg" alt="FlowDesk — service desk, work orders and SLA" width="640" /></a></p>
 
@@ -128,7 +79,7 @@ Backend multiempresa para operações de manutenção, suporte e serviços em ca
 
 ---
 
-### 05 · StockFlow — vendas e controle de estoque
+### 02 · StockFlow — vendas e controle de estoque
 
 <p align="center"><a href="https://github.com/HernandesWolf/StockFlow-H1"><img src="https://raw.githubusercontent.com/HernandesWolf/StockFlow-H1/main/docs/stockflow-banner.svg" alt="StockFlow — vendas, estoque e integridade" width="640" /></a></p>
 
@@ -141,6 +92,54 @@ API para operações comerciais com atenção especial à integridade dos dados.
 **Tecnologias:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · PostgreSQL · Flyway · JUnit · Mockito · Testcontainers · Docker.
 
 [Explorar o projeto →](https://github.com/HernandesWolf/StockFlow-H1)
+
+---
+
+### 03 · PRF TÁTICO — preparação inteligente para a PRF 2027
+
+<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
+
+[![PRF TÁTICO](https://img.shields.io/badge/Projeto-PRF_T%C3%81TICO-173F35?style=flat-square)](https://prf-tatico.vercel.app)
+
+Plataforma de preparação para concursos públicos, começando pela PRF 2027, com foco em desempenho no estilo CEBRASPE, aprendizagem adaptativa e evolução mensurável.
+
+**Trabalho técnico:** React 19, TypeScript, TanStack Start/Router, Tailwind CSS 4, Supabase/PostgreSQL, Drizzle, Bun, Vitest, GitHub Actions.
+
+**Estado:** em desenvolvimento ativo e acessível publicamente. Já conta com edital verticalizado, banco de questões em crescimento contínuo, resolução com histórico, caderno de erros, revisões, flashcards, simulado completo de 120 itens com seleção de língua estrangeira e mapa de incidência por disciplina. Ainda não é um produto completo: o banco de questões segue em expansão lote a lote.
+
+[▶ Testar a plataforma](https://prf-tatico.vercel.app)
+
+---
+
+### 04 · VYBRA EMOTION — inteligência emocional e organização pessoal
+
+<p align="center"><img src="assets/vybra-banner-principal-v4.svg" alt="VYBRA EMOTION — Sua vida. Seu ritmo. Sua evolução." width="640" /></p>
+
+![VYBRA EMOTION](https://img.shields.io/badge/Projeto-VYBRA_EMOTION-7C5CFF?style=flat-square)
+
+Plataforma em desenvolvimento que conecta rotina, emoções, finanças e um assistente pessoal em uma única experiência — sem reduzir a vida humana a uma lista de tarefas.
+
+**Trabalho técnico:** Java 21, Spring Boot, PostgreSQL com Flyway, autenticação JWT com refresh token rotativo e revogação, aplicativo Flutter conectado à API, Docker Compose e GitHub Actions.
+
+**Estado:** em resgate e desenvolvimento, com núcleo backend + mobile integrado (check-ins emocionais, tarefas, finanças e dashboard). Ainda não está homologado para produção nem aberto a beta com terceiros; assistente com avatar e conexões sociais são direção futura.
+
+---
+
+### 05 · NORTE — orientação pessoal com tecnologia
+
+<p align="center"><a href="https://github.com/HernandesWolf/NORTE"><img src="assets/norte-capa.svg" alt="NORTE — Seu tempo. Sua história. Seu caminho." width="640" /></a></p>
+
+[![NORTE](https://img.shields.io/badge/Projeto-NORTE-B87583?style=flat-square)](https://github.com/HernandesWolf/NORTE)
+
+Uma plataforma em desenvolvimento para ajudar pessoas a compreender seu momento, organizar prioridades e transformar possibilidades em próximos passos realistas.
+
+**O desafio:** criar uma experiência que não trate pessoas como máquinas de produtividade. O produto considera contexto, limites, energia, responsabilidades e objetivos individuais.
+
+**Trabalho técnico:** API REST com Java 21 e Spring Boot, autenticação JWT, persistência PostgreSQL, migrações Flyway e aplicativo Flutter.
+
+**Estado:** fundação do backend implementada e cliente Flutter em evolução. Recursos de IA fazem parte das próximas etapas — ainda não são funcionalidades concluídas.
+
+[Conheça o NORTE →](https://github.com/HernandesWolf/NORTE)
 
 ---
 
