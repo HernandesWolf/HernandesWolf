@@ -1,7 +1,7 @@
 <!--
   Perfil profissional — Hernandes Zion
   Repositório especial: o README.md deste repositório é exibido no perfil GitHub.
-  Reformulação 2026-12-27: trabalho primeiro, formação discreta no fim.
+  Reformulação 2026-12-27: apresentação inteligente no cabeçalho, todos os repositórios visíveis na primeira página, formação discreta no fim.
   Alegações de FlowDesk e StockFlow conferidas em auditoria código contra README.
 -->
 
@@ -17,13 +17,18 @@
 
 <p align="center">
   Construo APIs e sistemas com regras de negócio que precisam funcionar de verdade:<br />
-  multitenancy, transações, concorrência, segurança e testes automatizados.
+  multitenancy, transações, concorrência, segurança e testes automatizados.<br />
+  São 19 anos em operações críticas traduzidos em engenharia — auditoria, SLA,<br />
+  rastreabilidade e decisão sob pressão.
 </p>
 
-<p align="center">
-  São 19 anos em operações críticas traduzidos em engenharia —<br />
-  auditoria, SLA, rastreabilidade e decisão sob pressão.
-</p>
+<table align="center">
+  <tr>
+    <td align="center"><strong>Produto no ar</strong><br /><a href="https://prf-tatico.vercel.app">PRF TÁTICO</a> — preparação para a PRF 2027, em operação</td>
+    <td align="center"><strong>Código aberto para examinar</strong><br /><a href="https://github.com/HernandesWolf/Flowdesk_26">FlowDesk</a> · <a href="https://github.com/HernandesWolf/StockFlow-H1">StockFlow</a> · <a href="https://github.com/HernandesWolf/NORTE">NORTE</a></td>
+    <td align="center"><strong>Engenharia provada em teste</strong><br />Isolamento multiempresa contra vazamento · 67 testes de concorrência e idempotência</td>
+  </tr>
+</table>
 
 <p align="center">
   Brasil · oportunidades remotas ·
@@ -37,6 +42,63 @@
   <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker" />
 </p>
+
+---
+
+## Repositórios
+
+Todos os projetos, visíveis de cara. Clique na capa para abrir o código — ou, no PRF TÁTICO, a plataforma no ar.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/HernandesWolf/Flowdesk_26"><img src="https://raw.githubusercontent.com/HernandesWolf/Flowdesk_26/main/docs/flowdesk-banner.svg" alt="FlowDesk" width="100%" /></a><br />
+      <strong><a href="https://github.com/HernandesWolf/Flowdesk_26">FlowDesk</a></strong> — backend multiempresa de ordens de serviço<br />
+      Java 21 · Spring Boot · PostgreSQL · Testcontainers
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HernandesWolf/StockFlow-H1"><img src="https://raw.githubusercontent.com/HernandesWolf/StockFlow-H1/main/docs/stockflow-banner.svg" alt="StockFlow" width="100%" /></a><br />
+      <strong><a href="https://github.com/HernandesWolf/StockFlow-H1">StockFlow</a></strong> — vendas e estoque com integridade transacional<br />
+      Java 21 · Spring Boot · PostgreSQL · 67 testes
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO" width="100%" /></a><br />
+      <strong><a href="https://prf-tatico.vercel.app">PRF TÁTICO</a></strong> — produto no ar para a PRF 2027 (código privado)<br />
+      React 19 · TypeScript · Supabase/PostgreSQL
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HernandesWolf/NORTE"><img src="assets/norte-capa.svg" alt="NORTE" width="100%" /></a><br />
+      <strong><a href="https://github.com/HernandesWolf/NORTE">NORTE</a></strong> — orientação e organização pessoal<br />
+      Java 21 · Spring Boot · Flutter · PostgreSQL
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/vybra-banner-principal-v4.svg" alt="VYBRA EMOTION" width="100%" /><br />
+      <strong>VYBRA EMOTION</strong> — rotina, emoções e finanças (código privado)<br />
+      Java 21 · Spring Boot · Flutter · JWT com refresh rotativo
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/HernandesWolf/VagaRadar_H1"><img src="https://raw.githubusercontent.com/HernandesWolf/VagaRadar_H1/main/docs/vagaradar-banner.svg" alt="VagaRadar" width="100%" /></a><br />
+      <strong><a href="https://github.com/HernandesWolf/VagaRadar_H1">VagaRadar</a></strong> — análise determinística de lacunas de competências<br />
+      Java · Spring Boot · PostgreSQL · OpenAPI
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/HernandesWolf/Restaurante-landing-page"><img src="https://raw.githubusercontent.com/HernandesWolf/Restaurante-landing-page/main/docs/banner-restaurante.svg" alt="Restaurante" width="100%" /></a><br />
+      <strong><a href="https://github.com/HernandesWolf/Restaurante-landing-page">Restaurante</a></strong> — cardápio, pedidos e reservas com API REST<br />
+      Java · Spring Boot · PostgreSQL · JWT
+    </td>
+    <td width="50%" align="center">
+      <strong>Todos os repositórios públicos</strong><br /><br />
+      <a href="https://github.com/HernandesWolf?tab=repositories">github.com/HernandesWolf — aba Repositories →</a><br /><br />
+      Código, decisões técnicas, testes e CI abertos para exame.
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -77,11 +139,6 @@ Plataforma de preparação para concursos públicos em operação, começando pe
 [▶ Testar a plataforma](https://prf-tatico.vercel.app)
 
 ---
-
-## Também construindo
-
-- **VYBRA EMOTION** — rotina, emoções e finanças numa única experiência. Java 21, Spring Boot, PostgreSQL/Flyway, JWT com refresh rotativo e revogação, app Flutter conectado à API. Código privado.
-- **NORTE** — orientação e organização pessoal. API Java 21/Spring Boot com JWT e PostgreSQL/Flyway, cliente Flutter. [Ver o repositório →](https://github.com/HernandesWolf/NORTE)
 
 ## Base técnica
 
