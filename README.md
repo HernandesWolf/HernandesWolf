@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  Backend construído passo a passo — APIs, bancos de dados, segurança, testes e deploy, com o código aberto para avaliar.
+  Backend Java e Spring Boot — APIs, bancos de dados, segurança, testes e deploy, com o código aberto para avaliar.
 </p>
 
 <p align="center">
@@ -41,14 +41,14 @@
   <img src="https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white" alt="React 19" />
   <img src="https://img.shields.io/badge/Flutter-Dart-02569B?logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Python-automa%C3%A7%C3%A3o_%C2%B7_IA_%C2%B7_APIs-3776AB?logo=python&logoColor=white" alt="Python — automação, IA e APIs (em desenvolvimento)" />
+  <img src="https://img.shields.io/badge/Python-automa%C3%A7%C3%A3o_%C2%B7_IA_%C2%B7_APIs-3776AB?logo=python&logoColor=white" alt="Python — automação, IA e APIs" />
 </p>
 
 ---
 
 ## Olá! Que bom ter você por aqui.
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** (concluído em 2026), com foco em **backend Java e Spring Boot**. Trago mais de 19 anos de experiência em operações críticas e ambientes de negócio, e isso molda como construo software: primeiro o problema, quem é afetado por ele e quais regras precisam funcionar de verdade.
+Construo **backend Java e Spring Boot** para problemas reais de negócio. Trago mais de 19 anos de experiência em operações críticas e ambientes de negócio, e isso molda como construo software: primeiro o problema, quem é afetado por ele e quais regras precisam funcionar de verdade.
 
 Construo o ciclo completo de uma solução — domínio, regras de negócio, dados, segurança, integração, testes e deploy — em aplicações backend consistentes, documentadas e preparadas para evoluir. Também desenvolvo interfaces e produtos com **React/TypeScript** e **Flutter**, e estou aprofundando **Python** para automação, IA e APIs.
 
