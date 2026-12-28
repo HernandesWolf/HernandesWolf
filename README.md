@@ -1,12 +1,6 @@
-<!--
-  Perfil profissional — Hernandes Zion
-  Repositório especial: o README.md deste repositório é exibido no perfil GitHub.
-  Reformulação 2026-12-27: apresentação inteligente no cabeçalho, todos os repositórios visíveis na primeira página, formação discreta no fim.
-  Alegações de FlowDesk e StockFlow conferidas em auditoria código contra README.
--->
-
+<!-- Perfil profissional — Hernandes Zion | revisão editorial 2026-12 -->
 <p align="center">
-      <img src="assets/banner-github-backend-v6.svg" width="100%" alt="Banner de apresentação de Hernandes Zion" />
+  <img src="assets/banner-github-backend-v6.svg" width="100%" alt="Hernandes Zion — Backend Developer" />
 </p>
 
 <h1 align="center">Hernandes Zion</h1>
@@ -16,19 +10,10 @@
 </p>
 
 <p align="center">
-  Construo APIs e sistemas com regras de negócio que precisam funcionar de verdade:<br />
-  multitenancy, transações, concorrência, segurança e testes automatizados.<br />
-  São 19 anos em operações críticas traduzidos em engenharia — auditoria, SLA,<br />
-  rastreabilidade e decisão sob pressão.
+  Desenvolvo APIs e sistemas orientados a regras de negócio, integridade de dados,
+  segurança e confiabilidade. Minha experiência anterior em operações e liderança
+  reforça uma abordagem prática: rastreabilidade, processos claros e responsabilidade sobre resultados.
 </p>
-
-<table align="center">
-  <tr>
-    <td align="center"><strong>Produto no ar</strong><br /><a href="https://prf-tatico.vercel.app">PRF TÁTICO</a> — preparação para a PRF 2027, em operação</td>
-    <td align="center"><strong>Código aberto para examinar</strong><br /><a href="https://github.com/HernandesWolf/Flowdesk_26">FlowDesk</a> · <a href="https://github.com/HernandesWolf/StockFlow-H1">StockFlow</a> · <a href="https://github.com/HernandesWolf/NORTE">NORTE</a></td>
-    <td align="center"><strong>Engenharia provada em teste</strong><br />Isolamento multiempresa contra vazamento · 67 testes de concorrência e idempotência</td>
-  </tr>
-</table>
 
 <p align="center">
   Brasil · oportunidades remotas ·
@@ -40,103 +25,75 @@
   <img src="https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white" alt="Java 21" />
   <img src="https://img.shields.io/badge/Spring_Boot-3.x-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose" />
 </p>
 
 ---
 
-## Repositórios
-
-Todos os projetos, visíveis de cara. Clique na capa para abrir o código — ou, no PRF TÁTICO, a plataforma no ar.
+## Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/HernandesWolf/Flowdesk_26"><img src="https://raw.githubusercontent.com/HernandesWolf/Flowdesk_26/main/docs/flowdesk-banner.svg" alt="FlowDesk" width="100%" /></a><br />
-      <strong><a href="https://github.com/HernandesWolf/Flowdesk_26">FlowDesk</a></strong> — backend multiempresa de ordens de serviço<br />
-      Java 21 · Spring Boot · PostgreSQL · Testcontainers
+      <strong><a href="https://github.com/HernandesWolf/Flowdesk_26">FlowDesk</a></strong><br />
+      Backend multiempresa para ordens de serviço, com fluxo de estados, autorização por perfil, auditoria e SLA.<br />
+      <sub>Java 21 · Spring Boot · PostgreSQL · Testcontainers</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/HernandesWolf/StockFlow-H1"><img src="https://raw.githubusercontent.com/HernandesWolf/StockFlow-H1/main/docs/stockflow-banner.svg" alt="StockFlow" width="100%" /></a><br />
-      <strong><a href="https://github.com/HernandesWolf/StockFlow-H1">StockFlow</a></strong> — vendas e estoque com integridade transacional<br />
-      Java 21 · Spring Boot · PostgreSQL · 67 testes
+      <strong><a href="https://github.com/HernandesWolf/StockFlow-H1">StockFlow</a></strong><br />
+      API de vendas e estoque com controle de concorrência, idempotência e histórico de movimentações.<br />
+      <sub>Java 21 · Spring Boot · PostgreSQL · Testcontainers</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO" width="100%" /></a><br />
-      <strong><a href="https://prf-tatico.vercel.app">PRF TÁTICO</a></strong> — produto no ar para a PRF 2027 (código privado)<br />
-      React 19 · TypeScript · Supabase/PostgreSQL
+      <strong><a href="https://prf-tatico.vercel.app">PRF TÁTICO</a></strong><br />
+      Plataforma de estudos para concursos, com foco inicial na preparação para a PRF. Disponível para testes; código-fonte privado.<br />
+      <sub>React · TypeScript · Supabase · PostgreSQL</sub>
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/HernandesWolf/NORTE"><img src="assets/norte-capa.svg" alt="NORTE" width="100%" /></a><br />
-      <strong><a href="https://github.com/HernandesWolf/NORTE">NORTE</a></strong> — orientação e organização pessoal<br />
-      Java 21 · Spring Boot · Flutter · PostgreSQL
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/vybra-banner-principal-v4.svg" alt="VYBRA EMOTION" width="100%" /><br />
-      <strong>VYBRA EMOTION</strong> — rotina, emoções e finanças (código privado)<br />
-      Java 21 · Spring Boot · Flutter · JWT com refresh rotativo
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/HernandesWolf/VagaRadar_H1"><img src="https://raw.githubusercontent.com/HernandesWolf/VagaRadar_H1/main/docs/vagaradar-banner.svg" alt="VagaRadar" width="100%" /></a><br />
-      <strong><a href="https://github.com/HernandesWolf/VagaRadar_H1">VagaRadar</a></strong> — análise determinística de lacunas de competências<br />
-      Java · Spring Boot · PostgreSQL · OpenAPI
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/HernandesWolf/Restaurante-landing-page"><img src="https://raw.githubusercontent.com/HernandesWolf/Restaurante-landing-page/main/docs/banner-restaurante.svg" alt="Restaurante" width="100%" /></a><br />
-      <strong><a href="https://github.com/HernandesWolf/Restaurante-landing-page">Restaurante</a></strong> — cardápio, pedidos e reservas com API REST<br />
-      Java · Spring Boot · PostgreSQL · JWT
-    </td>
-    <td width="50%" align="center">
-      <strong>Todos os repositórios públicos</strong><br /><br />
-      <a href="https://github.com/HernandesWolf?tab=repositories">github.com/HernandesWolf — aba Repositories →</a><br /><br />
-      Código, decisões técnicas, testes e CI abertos para exame.
+      <strong><a href="https://github.com/HernandesWolf/NORTE">NORTE</a></strong><br />
+      Aplicação de orientação pessoal em desenvolvimento, com backend e experiência mobile.<br />
+      <sub>Java 21 · Spring Boot · Flutter · PostgreSQL</sub>
     </td>
   </tr>
 </table>
 
----
+### Outros projetos
 
-## Trabalho em destaque
-
-### 01 · FlowDesk — backend multiempresa para operações de serviço
-
-<p align="center"><a href="https://github.com/HernandesWolf/Flowdesk_26"><img src="https://raw.githubusercontent.com/HernandesWolf/Flowdesk_26/main/docs/flowdesk-banner.svg" alt="FlowDesk — service desk, work orders and SLA" width="640" /></a></p>
-
-API backend multiempresa de ordens de serviço: máquina de estados validada, isolamento entre empresas imposto no servidor e testado contra vazamento, acesso por perfil com JWT, trilha de auditoria transacional, alertas de SLA, notificações internas assíncronas e relatórios. Mais de 50 casos de teste, incluindo integração em PostgreSQL real via Testcontainers e CI no GitHub Actions.
-
-**Stack:** Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · Flyway · Testcontainers · Docker
-
-[Examinar o código e as decisões técnicas →](https://github.com/HernandesWolf/Flowdesk_26)
+- **[VagaRadar](https://github.com/HernandesWolf/VagaRadar_H1)** — API e interface para organizar candidaturas e comparar competências com requisitos de vagas.
+- **[Restaurante — Landing Page + API](https://github.com/HernandesWolf/Restaurante-landing-page)** — aplicação full-stack com pedidos, estoque, reservas e área administrativa.
+- **VYBRA EMOTION** — projeto privado em desenvolvimento; não listado como código público.
 
 ---
 
-### 02 · StockFlow — vendas e estoque com integridade transacional
+## Engenharia aplicada
 
-<p align="center"><a href="https://github.com/HernandesWolf/StockFlow-H1"><img src="https://raw.githubusercontent.com/HernandesWolf/StockFlow-H1/main/docs/stockflow-banner.svg" alt="StockFlow — vendas, estoque e integridade" width="640" /></a></p>
+### FlowDesk — regras de negócio e isolamento multiempresa
 
-API de vendas e estoque que não vende o que não tem: lock pessimista (`SELECT … FOR UPDATE`) contra concorrência, vendas idempotentes por `Idempotency-Key` com unicidade no banco, ledger de movimentações append-only e 67 testes, incluindo concorrência e idempotência contra PostgreSQL real via Testcontainers.
+API de ordens de serviço com máquina de estados explícita, isolamento por empresa derivado da identidade autenticada, autorização por papéis, trilha de auditoria transacional, alertas de SLA e notificações assíncronas. A suíte inclui testes unitários e de integração com PostgreSQL via Testcontainers.
 
-**Stack:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · PostgreSQL · Flyway · JUnit · Mockito · Testcontainers · Docker
+**Stack:** Java 21 · Spring Boot · Spring Security · JWT · PostgreSQL · Flyway · Testcontainers · Docker.
 
-[Examinar o código →](https://github.com/HernandesWolf/StockFlow-H1)
+[Ver código, testes e documentação](https://github.com/HernandesWolf/Flowdesk_26)
 
----
+### StockFlow — concorrência e integridade transacional
 
-### 03 · PRF TÁTICO — produto no ar para preparação à PRF 2027
+API de vendas e estoque que protege operações concorrentes com bloqueio pessimista (SELECT FOR UPDATE), exige chave de idempotência para criação de vendas e registra movimentações sem apagar o histórico. Valores monetários usam BigDecimal no Java e NUMERIC no banco.
 
-<p align="center"><a href="https://prf-tatico.vercel.app"><img src="assets/prf-tatico-capa-oficial.svg" alt="PRF TÁTICO — Estude com método. Avance com precisão. Clique para testar a plataforma" width="640" /></a></p>
+**Stack:** Java 21 · Spring Boot · Spring Data JPA · Spring Security · PostgreSQL · Flyway · JUnit · Mockito · Testcontainers.
 
-Plataforma de preparação para concursos públicos em operação, começando pela PRF 2027: edital verticalizado, banco de questões em expansão contínua, resolução com histórico, caderno de erros, revisões, flashcards e simulado completo no estilo CEBRASPE. Produto em evolução contínua; código-fonte privado.
+[Ver código, testes e documentação](https://github.com/HernandesWolf/StockFlow-H1)
 
-**Stack:** React 19 · TypeScript · TanStack · Tailwind CSS 4 · Supabase/PostgreSQL · Drizzle · Vitest · GitHub Actions
+### PRF TÁTICO — produto digital
 
-[▶ Testar a plataforma](https://prf-tatico.vercel.app)
+Plataforma web disponível para testes, construída para apoiar uma rotina de preparação para concursos. O produto está em evolução; o repositório é privado, portanto o código não está disponível para avaliação pública.
+
+[▶ Acessar a plataforma](https://prf-tatico.vercel.app)
 
 ---
 
@@ -144,31 +101,27 @@ Plataforma de preparação para concursos públicos em operação, começando pe
 
 | Área | Tecnologias e práticas |
 |---|---|
-| **Backend** | Java 21, Spring Boot, Spring Web, Spring Data JPA, Spring Security, APIs REST, DTOs, validação, OpenAPI |
-| **Dados** | PostgreSQL, SQL, Hibernate, Flyway, transações, concorrência, idempotência |
-| **Segurança** | JWT, autorização por perfil, isolamento multiempresa, RLS |
+| **Backend** | Java 21, Spring Boot, Spring Web, Spring Data JPA, Spring Security, APIs REST, validação, OpenAPI |
+| **Dados** | PostgreSQL, SQL, Hibernate, Flyway, transações, concorrência e idempotência |
+| **Segurança** | JWT, autorização por perfil, isolamento multiempresa |
 | **Qualidade** | JUnit 5, Mockito, MockMvc, Testcontainers, Vitest, GitHub Actions |
-| **Infraestrutura** | Docker, Docker Compose, Maven, Git |
-| **Produto** | React/TypeScript e Flutter quando o produto pede interface; Python para automação e APIs |
+| **Infraestrutura** | Docker, Docker Compose, Maven e Git |
+| **Interfaces** | React, TypeScript e Flutter em projetos específicos |
 
-Meu eixo é **backend Java/Spring Boot**. O restante entra a serviço do produto — e cada repositório mostra o nível real de cada tecnologia.
+Meu foco principal é **backend com Java e Spring Boot**. As demais tecnologias aparecem conforme a necessidade de cada produto e estão demonstradas nos respectivos repositórios.
 
 ## Formação
 
 Tecnólogo em Análise e Desenvolvimento de Sistemas.
 
-## Vamos conversar?
+## Contato
 
-Se você procura um desenvolvedor backend que entrega APIs consistentes, documentadas e testadas, com código aberto para examinar — fale comigo no LinkedIn ou por e-mail.
+Estou aberto a oportunidades em desenvolvimento backend, especialmente com Java e Spring Boot.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/"><strong>Conecte-se comigo no LinkedIn</strong></a>
+  <a href="https://www.linkedin.com/in/ernandes-j-barboza-a455232b5/"><strong>LinkedIn</strong></a>
   ·
-  <a href="mailto:jussieromenssageiro@gmail.com"><strong>Entre em contato por e-mail</strong></a>
+  <a href="mailto:jussieromenssageiro@gmail.com"><strong>E-mail</strong></a>
 </p>
 
----
-
-<p align="center">
-  <em>Software que aguenta regra de negócio, concorrência e auditoria.</em>
-</p>
+<p align="center"><em>APIs confiáveis. Regras claras. Dados consistentes.</em></p>
